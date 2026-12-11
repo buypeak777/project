@@ -1,0 +1,11 @@
+{
+  "name": "订阅中心",
+  "appid": "__UNI__SUBPORTAL",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "uniStatistics": { "enable": false },
+  "h5": {
+    "title": "订阅中心",
+    "router": { "mode": "hash" }
+  }
+}
